@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MediCheck AI — Clarity for Your Symptoms, in Seconds</title>
+<meta name="description" content="Describe your symptoms and get clear AI-powered guidance in seconds. Free to start. Not a replacement for a doctor." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0B1220;
+    color: #E8EDF4;
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  .display-font { font-family: 'Space Grotesk', sans-serif; }
+  .mono-font { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+
+  header.nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px; border-bottom: 1px solid #1C2536;
+  }
+  .logo { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; }
+  .nav-cta {
+    background: #4FD1C5; color: #0B1220; padding: 10px 18px; border-radius: 10px;
+    font-weight: 600; font-size: 14px;
+  }
+
+  .hero { padding: 56px 20px 40px; text-align: center; }
+  .hero h1 { font-size: 34px; line-height: 1.25; margin-bottom: 16px; }
+  .hero p.sub { font-size: 16px; color: #8B98AC; margin-bottom: 28px; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #4FD1C5; color: #0B1220; font-weight: 700; font-size: 15px;
+    padding: 14px 28px; border-radius: 12px;
+  }
+  .link-secondary { display: block; margin-top: 16px; font-size: 13px; color: #8B98AC; }
+
+  .pulse-wrap { display: flex; justify-content: center; margin: 32px 0; }
+
+  section { padding: 48px 20px; border-top: 1px solid #1C2536; }
+  section .eyebrow { font-size: 12px; letter-spacing: 2px; color: #4FD1C5; font-weight: 600; margin-bottom: 10px; }
+  section h2 { font-size: 24px; margin-bottom: 16px; }
+  section p { color: #8B98AC; font-size: 15px; }
+
+  .steps { display: flex; flex-direction: column; gap: 24px; margin-top: 24px; }
+  .step { display: flex; gap: 16px; }
+  .step-num {
+    flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%;
+    background: #131B2E; border: 1px solid #4FD1C5; color: #4FD1C5;
+    display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px;
+  }
+  .step h3 { font-size: 16px; margin-bottom: 4px; }
+  .step p { font-size: 14px; }
+
+  .trust-card {
+    background: #131B2E; border: 1px solid #1C2536; border-radius: 14px;
+    padding: 20px; margin-top: 20px;
+  }
+
+  .pricing-grid { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+  .price-card { background: #131B2E; border: 1px solid #1C2536; border-radius: 14px; padding: 20px; }
+  .price-card.plus { border-color: #4FD1C5; }
+  .price-card h3 { font-size: 16px; margin-bottom: 4px; }
+  .price-card .price { font-family: 'IBM Plex Mono', monospace; color: #4FD1C5; font-size: 20px; margin-bottom: 12px; }
+  .price-card ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .price-card li { font-size: 13px; color: #8B98AC; padding-left: 16px; position: relative; }
+  .price-card li::before { content: "●"; color: #4FD1C5; position: absolute; left: 0; font-size: 10px; top: 5px; }
+
+  .faq-item { margin-top: 20px; }
+  .faq-item h3 { font-size: 15px; margin-bottom: 6px; color: #E8EDF4; }
+  .faq-item p { font-size: 14px; }
+
+  .final-cta { text-align: center; padding: 56px 20px; }
+  .final-cta h2 { font-size: 26px; margin-bottom: 24px; }
+
+  footer { padding: 32px 20px; text-align: center; border-top: 1px solid #1C2536; }
+  footer p { font-size: 13px; color: #8B98AC; }
+  footer .foot-links { margin-top: 10px; }
+  footer .foot-links a { color: #8B98AC; font-size: 13px; margin: 0 8px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo display-font">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+    MediCheck AI
+  </div>
+  <a class="nav-cta" href="https://medicheck-ai-lake.vercel.app/">Try Free</a>
+</header>
+
+<section class="hero">
+  <h1 class="display-font">Know what's going on with your body — in seconds, not in a waiting room.</h1>
+  <p class="sub">MediCheck AI listens to your symptoms and gives you clear, calm guidance on what might be happening and what to do next. Free to start. No appointment. No judgment.</p>
+  <a class="btn-primary" href="https://medicheck-ai-lake.vercel.app/">Check My Symptoms — Free</a>
+  <a class="link-secondary" href="#how-it-works">See how it works ↓</a>
+
+  <div class="pulse-wrap">
+    <svg width="240" height="60" viewBox="0 0 240 60">
+      <polyline points="0,30 40,30 55,10 70,50 85,30 240,30" fill="none" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow mono-font">THE PROBLEM</div>
+  <h2 class="display-font">Not every symptom needs a hospital queue. But every symptom deserves an answer.</h2>
+  <p>You Google your symptoms at 2am and end up more scared than informed. You wait days for a doctor's appointment for something that might just need rest and water — or might not. Either way, not knowing is the worst part.</p>
+</section>
+
+<section id="how-it-works">
+  <div class="eyebrow mono-font">HOW IT WORKS</div>
+  <h2 class="display-font">Three steps to clarity</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div>
+        <h3 class="display-font">Describe it</h3>
+        <p>Tell MediCheck AI what you're feeling, in plain language. No medical jargon needed.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div>
+        <h3 class="display-font">Get clarity</h3>
+        <p>Our AI analyzes your symptoms and gives you a calm, structured breakdown: possible causes, self-care tips, and clear red flags to watch for.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div>
+        <h3 class="display-font">Know your next move</h3>
+        <p>Whether it's "rest and fluids" or "see a doctor today," you'll know exactly what to do next — with confidence, not panic.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow mono-font">TRUST</div>
+  <h2 class="display-font">Built to inform you, never to replace your doctor.</h2>
+  <div class="trust-card">
+    <p>MediCheck AI is a first step, not a final answer. Every result comes with clear guidance on when self-care is enough — and when it's time to see a real healthcare professional. We take that responsibility seriously.</p>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow mono-font">PRICING</div>
+  <h2 class="display-font">Start free. Upgrade when you need more.</h2>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3 class="display-font">Free</h3>
+      <div class="price mono-font">R0</div>
+      <ul>
+        <li>3 symptom checks per day</li>
+        <li>Instant AI guidance</li>
+        <li>Basic history</li>
+      </ul>
+    </div>
+    <div class="price-card plus">
+      <h3 class="display-font">MediCheck AI Plus</h3>
+      <div class="price mono-font">R49 / month</div>
+      <ul>
+        <li>Unlimited symptom checks</li>
+        <li>Full searchable history</li>
+        <li>Priority, more detailed AI analysis</li>
+        <li>Early access to new features</li>
+      </ul>
+    </div>
+  </div>
+  <a class="btn-primary" style="margin-top:24px;" href="https://medicheck-ai-lake.vercel.app/">Try It Free Now</a>
+</section>
+
+<section>
+  <div class="eyebrow mono-font">FAQ</div>
+  <h2 class="display-font">Questions, answered</h2>
+  <div class="faq-item">
+    <h3>Is this a replacement for a doctor?</h3>
+    <p>No. MediCheck AI gives general guidance to help you understand your symptoms and decide your next step. Always see a licensed healthcare professional for diagnosis and treatment.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Is my information private?</h3>
+    <p>Yes. Your symptom checks aren't tied to an account or stored on our servers — they stay on your own device.</p>
+  </div>
+  <div class="faq-item">
+    <h3>What happens if my symptoms sound serious?</h3>
+    <p>MediCheck AI will clearly flag when something needs urgent attention and tell you to seek care immediately.</p>
+  </div>
+</section>
+
+<section class="final-cta">
+  <h2 class="display-font">Your body's talking. Let's understand what it's saying.</h2>
+  <a class="btn-primary" href="https://medicheck-ai-lake.vercel.app/">Check My Symptoms — Free</a>
+</section>
+
+<footer>
+  <p class="mono-font">MediCheck AI — clarity for your symptoms, in seconds.</p>
+  <div class="foot-links">
+    <a href="https://medicheck-ai-lake.vercel.app/privacy.html">Privacy</a>
+    <a href="https://medicheck-ai-lake.vercel.app/terms.html">Terms</a>
+  </div>
+  <p style="margin-top:12px;">© 2026 MediCheck AI · South Africa</p>
+</footer>
+
+</body>
+</html>
+
